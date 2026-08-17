@@ -1,0 +1,18 @@
+// NYU color scheme for just-the-docs.
+// Primary is NYU Violet (PMS 269, #57068C); the brighter Ultra Violet (#8900E1)
+// is used for hover/active states. Only variable overrides belong here — this file
+// is imported before the theme's rules. Extra CSS lives in _sass/custom/custom.scss,
+// which just-the-docs imports last.
+
+$nyu-violet: #57068c;
+$nyu-ultra-violet: #8900e1;
+$nyu-light-violet: #f3ecf8;
+
+$link-color: $nyu-violet;
+$btn-primary-color: $nyu-violet;
+$body-heading-color: $nyu-violet;
+$nav-child-link-color: #424242;
+$sidebar-color: $nyu-light-violet;
+$border-color: #e0d5ea;
+$code-background-color: #f7f4fa;
+$feedback-color: darken($sidebar-color, 3%);

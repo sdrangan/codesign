@@ -1,0 +1,13 @@
+# Jekyll build output
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+Gemfile.lock
+vendor/
+
+# Proposal source — kept locally, not published
+*.pdf
+
+# Local editor/tool state
+.claude/settings.local.json

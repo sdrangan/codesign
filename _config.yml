@@ -1,0 +1,37 @@
+title: "Wireless Hardware-Algorithm Co-Design"
+description: "NSF NeTs Medium: Energy-Efficient and Reconfigurable Wireless Networks through Hardware-Algorithm Co-Design"
+
+remote_theme: just-the-docs/just-the-docs
+baseurl: "/codesign" # Project page: https://sdrangan.github.io/codesign
+url: "https://sdrangan.github.io"
+
+# Navigation settings
+nav_sort: case_insensitive
+search_enabled: false
+back_to_top: true
+back_to_top_text: "Back to top"
+
+# Markdown options
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+github_repo_url: "https://github.com/sdrangan/codesign"
+
+# NYU palette, defined in _sass/color_schemes/nyu.scss
+color_scheme: nyu
+
+# Award metadata, surfaced in the page footer content
+award:
+  agency: "National Science Foundation"
+  program: "CNS Core / NeTS Medium"
+  number: "CNS-2504400"
+  institution: "New York University"
+
+exclude:
+  - CLAUDE.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - "*.pdf"
